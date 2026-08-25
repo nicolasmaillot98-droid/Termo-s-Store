@@ -1,0 +1,58 @@
+
+@media (max-width: 768px) {
+
+    .propiedades-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+
+    .propiedades-productos {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header-container {
+        padding: 15px;
+    }
+
+    .lista-navegacion {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .lista-navegacion {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .descripcion-inicio h1 {
+        font-size: 2.5rem;
+    }
+
+    .descripcion-inicio p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .formulario-contacto {
+        width: 100%;
+        padding: 20px;
+    }
+}
